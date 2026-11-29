@@ -13,7 +13,6 @@ import TeamPage from './pages/public/TeamPage';
 import ProjectPage from './pages/public/ProjectPage';
 import PresentationsPage from './pages/public/PresentationsPage';
 import PresentationDetailPage from './pages/public/PresentationDetailPage';
-import RoadmapPage from './pages/public/RoadmapPage';
 import ArchitecturePage from './pages/public/ArchitecturePage';
 import LoginPage from './pages/auth/LoginPage';
 import UnauthorizedPage from './pages/auth/UnauthorizedPage';
@@ -96,7 +95,7 @@ export default function App() {
         <Route path="/project" element={<ProjectPage />} />
         <Route path="/presentations" element={<PresentationsPage />} />
         <Route path="/presentations/:id" element={<PresentationDetailPage />} />
-        <Route path="/roadmap" element={<RoadmapPage />} />
+        <Route path="/roadmap" element={<Navigate to="/project" replace />} />
         <Route path="/architecture" element={<ArchitecturePage />} />
         <Route path="/login" element={<LoginPage />} />
         <Route path="/unauthorized" element={<UnauthorizedPage />} />

@@ -17,30 +17,30 @@ async function run() {
   const team = [
     {
       name: 'Aryan Sharma',
-      role: 'AI Pipeline Lead',
-      technical_focus: 'The AI pipeline — turning a photographed handwritten prescription into structured data through fixed-form capture, doctor-adaptive recognition, and safe human-confirmed extraction.',
-      responsibilities: 'Python, PyTorch/Transformers (fine-tuning), OpenCV (document perspective correction), OCR/HTR model evaluation (CER/WER).',
+      role: 'Anonymization Pipeline & Backend Integration',
+      technical_focus: 'Anonymization Pipeline & Backend Integration',
+      responsibilities: 'FastAPI, Python, PyMuPDF, ML De-Identification',
       display_order: 1
     },
     {
       name: 'Amitesh Kr. Singh',
-      role: 'Deployment, Model Training',
-      technical_focus: 'Supabase Deployment, Training model capable of Calibrating',
-      responsibilities: 'Postgres, JavaScript, Computer Vision',
+      role: 'Database deployment & Backend Integration',
+      technical_focus: 'Database deployment & Backend Integration',
+      responsibilities: 'Supabase PostgreSQL, RLS Policies, Express Backend, Storage',
       display_order: 2
     },
     {
       name: 'Aniket Raj',
-      role: 'Frontend Lead',
-      technical_focus: 'UI/UX architecture, responsive design system,',
-      responsibilities: 'React,Javascript,Tailwind CSS,Node js',
+      role: 'Frontend Development, UI/UX Design & Testing',
+      technical_focus: 'Frontend Development, UI/UX Design & Testing',
+      responsibilities: 'React, Vite, Tailwind CSS, Component Architecture, Testing',
       display_order: 3
     },
     {
       name: 'Chirag Lamba',
-      role: 'Frontend Assistance + Backend',
-      technical_focus: 'Github Actions , Github Pages Deployment , Backend , Testing ',
-      responsibilities: 'GitHub Actions, System Integration, Testing,',
+      role: 'Frontend Development, Application Backend & Website Deployment',
+      technical_focus: 'Frontend Development, Application Backend & Website Deployment',
+      responsibilities: 'Frontend Modules, Node.js API, Production Deployment, Testing',
       display_order: 4
     }
   ];

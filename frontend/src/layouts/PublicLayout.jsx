@@ -18,7 +18,6 @@ export default function PublicLayout() {
     { to: '/project', label: 'Project' },
     { to: '/team', label: 'Team' },
     { to: '/presentations', label: 'Presentations' },
-    { to: '/roadmap', label: 'Roadmap' },
     { to: '/architecture', label: 'Architecture' },
   ];
 

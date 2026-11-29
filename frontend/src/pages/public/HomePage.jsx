@@ -16,10 +16,26 @@ const FEATURES = [
 ];
 
 const TEAM = [
-  { name: 'Aryan Sharma', role: 'AI Pipeline Lead' },
-  { name: 'Amitesh Kr. Singh', role: 'Deployment, Model Training' },
-  { name: 'Aniket Raj', role: 'Frontend Lead' },
-  { name: 'Chirag Lamba', role: 'Frontend Assistance + Backend' },
+  {
+    name: 'Aryan Sharma',
+    roll: '1024170135',
+    role: 'Anonymization Pipeline & Backend Integration',
+  },
+  {
+    name: 'Amitesh Kr. Singh',
+    roll: '1024170149',
+    role: 'Database deployment & Backend Integration',
+  },
+  {
+    name: 'Aniket Raj',
+    roll: '1024170146',
+    role: 'Frontend Development, UI/UX Design & Testing',
+  },
+  {
+    name: 'Chirag Lamba',
+    roll: '1024170138',
+    role: 'Frontend Development, Application Backend & Website Deployment',
+  },
 ];
 
 export default function HomePage() {
@@ -119,13 +135,16 @@ export default function HomePage() {
           <Link to="/team" className="text-sky-400 hover:text-sky-300 font-semibold">View full team page →</Link>
         </p>
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          {TEAM.map(({ name, role }) => (
-            <div key={name} className="card card-body text-center hover:border-sky-400/50 hover:shadow-card-hover transition-all duration-200">
-              <div className="w-14 h-14 bg-gradient-to-tr from-sky-400 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-[0_0_20px_rgba(56,189,248,0.35)]">
-                <span className="text-slate-950 font-extrabold text-base">{name.split(' ').map(n => n[0]).join('')}</span>
+          {TEAM.map(({ name, roll, role }) => (
+            <div key={name} className="card card-body text-center hover:border-sky-400/50 hover:shadow-card-hover transition-all duration-200 flex flex-col justify-between">
+              <div>
+                <div className="w-14 h-14 bg-gradient-to-tr from-sky-400 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4 shadow-[0_0_20px_rgba(56,189,248,0.35)]">
+                  <span className="text-slate-950 font-extrabold text-base">{name.split(' ').map(n => n[0]).join('')}</span>
+                </div>
+                <p className="font-bold text-white text-sm">{name}</p>
+                <p className="text-[11px] font-mono text-slate-400 mt-0.5">Roll: {roll}</p>
               </div>
-              <p className="font-bold text-white text-sm">{name}</p>
-              <p className="text-sky-400 text-xs mt-1 font-medium">{role}</p>
+              <p className="text-sky-400 text-xs mt-3 font-medium leading-relaxed">{role}</p>
             </div>
           ))}
         </div>
